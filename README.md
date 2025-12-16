@@ -1,2 +1,2 @@
-# uber-data-engineering-pipeline
-End-to-end uber data engineering pipeline using Spark, Airflow and Databricks CE
+# bank-data-engineering-pipeline
+End-to-end bank data engineering pipeline using Spark, Airflow and Databricks CE
